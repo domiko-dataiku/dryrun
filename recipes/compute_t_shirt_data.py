@@ -23,6 +23,7 @@ df = pd.read_csv(BytesIO(data))
 
 # -------------------------------------------------------------------------------- NOTEBOOK-CELL: CODE
 df['total'] = df['tshirt_price'] * df['tshirt_quantity']
+df['total_yen'] = df['tshirt_price'] * df['tshirt_quantity']*143.95
 
 # update text category description
 df['tshirt_category'] = df['tshirt_category'].str.replace('Wh ', 'White ')
