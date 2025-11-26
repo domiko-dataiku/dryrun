@@ -225,7 +225,8 @@
     "Asset:Standard Enablement Content",
     "Technical Dimension:Version control",
     "Technical Dimension:GIT",
-    "imported"
+    "imported",
+    "duplicated"
   ],
   "customFields": {
     "gdpr_forbid_dataset_sharing": false,
